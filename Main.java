@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        boolean salir = true;
+        boolean salir = false;
 
         while (salir) {
             
@@ -45,7 +45,7 @@ public class Main {
                 System.out.println("Ingrese la transformación del vampiro:");
                 String vozPrincesa = scanner.nextLine();
 
-                user = new Vampiro(nombrePrincesa, skillPrincesa, nivelPrincesa, vozPrincesa);
+                user = new Princesa(nombrePrincesa, skillPrincesa, nivelPrincesa, vozPrincesa);
                 break;
 
             case 3:
@@ -62,11 +62,11 @@ public class Main {
                 System.out.println("Ingrese la transformación del vampiro:");
                 String fuegoDragon = scanner.nextLine();
 
-                user = new Vampiro(nombreDragon, skillDragon, nivelDragon, fuegoDragon);
+                user = new Dragon(nombreDragon, skillDragon, nivelDragon, fuegoDragon);
                 break;
 
             case 4:
-                salir = false; 
+                salir = true; 
                 System.out.println("Hasta una nueva aventura!");
                 break;
 
@@ -77,6 +77,9 @@ public class Main {
         
         if (user != null) {
             System.out.println(user.getMostrarInfo());
+            user.poder();
+            user.aumentarNivel();
+            System.out.println("Nuevo nivel: " + user.getNivel());
         }
     }
 

@@ -10,6 +10,6 @@ public class Vampiro extends Personajes {
 
     @Override
     public void poder(){
-        System.out.println(getNombre() + "se convierte en murciélago" + transformacion);
+        System.out.println(getNombre() + " se convierte en murciélago " + transformacion);
     }
 }

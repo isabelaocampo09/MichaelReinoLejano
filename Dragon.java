@@ -1,5 +1,3 @@
-
-
 public class Dragon extends Personajes{
     
     private String fuego;
@@ -11,7 +9,7 @@ public class Dragon extends Personajes{
 
     @Override
     public void poder(){
-        System.out.println(getNombre() + "lanza fuego por la boca" + fuego);
+        System.out.println(getNombre() + " lanza fuego por la boca " + fuego);
     }
 }
 

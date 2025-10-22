@@ -10,6 +10,6 @@ public class Princesa extends Personajes {
 
     @Override
     public void poder(){
-        System.out.println(getNombre() + "hipnotiza con la voz" + voz);
+        System.out.println(getNombre() + " hipnotiza con la voz " + voz);
     }
 }
